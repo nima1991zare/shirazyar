@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+  <title id="title">لوگوی شیراز‌یار</title>
+  <desc id="desc">سرو هندسی در قاب فیروزه‌ای با مسیر وای و نارنج</desc>
+  <rect width="1200" height="400" fill="#FFFFFF"/>
+  <g transform="translate(820 52)">
+    <path fill="#087F8C" d="M104 0h88l104 104v88L192 296h-88L0 192v-88z"/>
+    <path fill="#FBF6EE" d="M148 34c-33 38-48 86-42 132 4 31 20 49 31 58v17h22v-17c11-9 27-27 31-58 6-46-9-94-42-132z"/>
+    <path fill="none" stroke="#6D3A7D" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" d="M145 219v-52l-27-26m27 26l38-49"/>
+    <circle cx="183" cy="108" r="15" fill="#C76D32"/>
+  </g>
+  <text x="760" y="184" direction="rtl" text-anchor="end" fill="#6D3A7D" font-family="Vazirmatn, sans-serif" font-size="106" font-weight="700">شیراز‌یار</text>
+  <text x="760" y="255" direction="rtl" text-anchor="end" fill="#1C1917" font-family="Vazirmatn, sans-serif" font-size="34">شیراز را به سبک خودت تجربه کن</text>
+</svg>

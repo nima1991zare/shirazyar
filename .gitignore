@@ -1,0 +1,16 @@
+**/.dart_tool/
+**/.idea/
+**/.vscode/
+**/__pycache__/
+**/.pytest_cache/
+**/.ruff_cache/
+**/.coverage
+**/build/
+**/.env
+**/*.jks
+**/*.keystore
+**/key.properties
+**/hs_err_pid*.log
+app/android/local.properties
+backend/*.db
+backend/*.sqlite*

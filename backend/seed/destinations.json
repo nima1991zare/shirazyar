@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Tomb of Hafez",
+    "latitude": 29.6259,
+    "longitude": 52.5586,
+    "categories": ["culture", "poetry", "historic-site"],
+    "source_urls": ["https://en.wikipedia.org/wiki/Tomb_of_Hafez"]
+  },
+  {
+    "name": "Nasir ol Molk Mosque",
+    "latitude": 29.6085,
+    "longitude": 52.5488,
+    "categories": ["architecture", "religious-site", "historic-site"],
+    "source_urls": ["https://en.wikipedia.org/wiki/Nasir-ol-Molk_Mosque"]
+  },
+  {
+    "name": "Persepolis",
+    "latitude": 29.935,
+    "longitude": 52.8914,
+    "categories": ["archaeology", "unesco", "historic-site"],
+    "source_urls": ["https://whc.unesco.org/en/list/114/"]
+  }
+]

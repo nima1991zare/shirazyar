@@ -1,0 +1,626 @@
+{
+  "version": 2,
+  "verifiedAt": null,
+  "places": [
+    {
+      "id": "hafez",
+      "nameFa": "آرامگاه حافظ",
+      "nameEn": "Tomb of Hafez",
+      "category": "شعر و ادبیات",
+      "latitude": 29.6259,
+      "longitude": 52.5586,
+      "durationMinutes": 75,
+      "indoor": false,
+      "familyFriendly": true,
+      "sourceUrl": "https://www.visitiran.ir/attraction/tomb-hafez",
+      "searchAliases": [
+        "حافظیه",
+        "hafez",
+        "hafezieh"
+      ],
+      "imageUrl": "assets/images/places/hafez.jpg",
+      "imageAttribution": "© Wikimedia Commons — Tomb of Hafez (CC BY-SA)"
+    },
+    {
+      "id": "saadi",
+      "nameFa": "آرامگاه سعدی",
+      "nameEn": "Tomb of Saadi",
+      "category": "شعر و ادبیات",
+      "latitude": 29.6224,
+      "longitude": 52.5835,
+      "durationMinutes": 60,
+      "indoor": false,
+      "familyFriendly": true,
+      "sourceUrl": "https://www.visitiran.ir/attraction/tomb-saadi",
+      "searchAliases": [
+        "سعدیه",
+        "saadi",
+        "saadieh"
+      ],
+      "imageUrl": "assets/images/places/saadi.jpg",
+      "imageAttribution": "© Wikimedia Commons — Tomb of Saadi (CC BY-SA)"
+    },
+    {
+      "id": "eram",
+      "nameFa": "باغ ارم",
+      "nameEn": "Eram Garden",
+      "category": "باغ‌های ایرانی",
+      "latitude": 29.6359,
+      "longitude": 52.5255,
+      "durationMinutes": 90,
+      "indoor": false,
+      "familyFriendly": true,
+      "sourceUrl": "https://whc.unesco.org/en/list/1372/",
+      "searchAliases": [
+        "باغ ارم شیراز",
+        "eram garden"
+      ],
+      "imageUrl": "assets/images/places/eram.jpg",
+      "imageAttribution": "© Wikimedia Commons — Eram Garden (CC BY-SA)"
+    },
+    {
+      "id": "nasir-ol-molk",
+      "nameFa": "مسجد نصیرالملک",
+      "nameEn": "Nasir al-Mulk Mosque",
+      "category": "تاریخ و معماری",
+      "latitude": 29.6085,
+      "longitude": 52.5488,
+      "durationMinutes": 60,
+      "indoor": true,
+      "familyFriendly": true,
+      "sourceUrl": "https://www.visitiran.ir/attraction/nasir-ol-molk-mosque",
+      "searchAliases": [
+        "مسجد صورتی",
+        "nasir ol molk",
+        "pink mosque"
+      ],
+      "imageUrl": "assets/images/places/nasir-ol-molk.jpg",
+      "imageAttribution": "تصویر اختصاصی شیراز‌یار — نسخه نمایشی"
+    },
+    {
+      "id": "vakil-bazaar",
+      "nameFa": "بازار وکیل",
+      "nameEn": "Vakil Bazaar",
+      "category": "خرید و بازار",
+      "latitude": 29.6147,
+      "longitude": 52.5467,
+      "durationMinutes": 90,
+      "indoor": true,
+      "familyFriendly": true,
+      "sourceUrl": "https://www.visitiran.ir/attraction/vakil-bazaar",
+      "searchAliases": [
+        "بازار وکیل شیراز",
+        "vakil bazaar"
+      ],
+      "imageUrl": "assets/images/places/vakil-bazaar.jpg",
+      "imageAttribution": "© Wikimedia Commons — Vakil Bazaar (CC BY-SA) thumb"
+    },
+    {
+      "id": "vakil-mosque",
+      "nameFa": "مسجد وکیل",
+      "nameEn": "Vakil Mosque",
+      "category": "تاریخ و معماری",
+      "latitude": 29.6134,
+      "longitude": 52.5457,
+      "durationMinutes": 45,
+      "indoor": true,
+      "familyFriendly": true,
+      "sourceUrl": "https://www.visitiran.ir/attraction/vakil-mosque",
+      "searchAliases": [
+        "مسجد وکیل شیراز",
+        "vakil mosque"
+      ],
+      "imageUrl": "assets/images/places/vakil-mosque.jpg",
+      "imageAttribution": "© Wikimedia Commons — Vakil Mosque (CC BY-SA)"
+    },
+    {
+      "id": "vakil-bath",
+      "nameFa": "حمام وکیل",
+      "nameEn": "Vakil Bath",
+      "category": "موزه‌ها",
+      "latitude": 29.6151,
+      "longitude": 52.5448,
+      "durationMinutes": 60,
+      "indoor": true,
+      "familyFriendly": true,
+      "sourceUrl": "https://www.visitiran.ir/attraction/vakil-bath",
+      "searchAliases": [
+        "حمام وکیل شیراز",
+        "vakil bath"
+      ],
+      "imageUrl": "assets/images/places/vakil-bath.jpg",
+      "imageAttribution": "تصویر اختصاصی شیراز‌یار — نسخه نمایشی"
+    },
+    {
+      "id": "karim-khan-citadel",
+      "nameFa": "ارگ کریم‌خان",
+      "nameEn": "Arg of Karim Khan",
+      "category": "تاریخ و معماری",
+      "latitude": 29.6177,
+      "longitude": 52.5449,
+      "durationMinutes": 60,
+      "indoor": false,
+      "familyFriendly": true,
+      "sourceUrl": "https://www.visitiran.ir/attraction/karim-khan-citadel",
+      "searchAliases": [
+        "ارگ کریم خان",
+        "karim khan citadel"
+      ],
+      "imageUrl": "assets/images/places/karim-khan-citadel.jpg",
+      "imageAttribution": "© Wikimedia Commons — Arg of Karim Khan (CC BY-SA)"
+    },
+    {
+      "id": "shah-cheragh",
+      "nameFa": "حرم شاهچراغ",
+      "nameEn": "Shah Cheragh",
+      "category": "زیارتی و مذهبی",
+      "latitude": 29.6097,
+      "longitude": 52.5439,
+      "durationMinutes": 75,
+      "indoor": true,
+      "familyFriendly": true,
+      "sourceUrl": "https://shahecheragh.ir/",
+      "searchAliases": [
+        "شاه چراغ",
+        "shah cheragh"
+      ],
+      "imageUrl": "assets/images/places/shah-cheragh.jpg",
+      "imageAttribution": "© Wikimedia Commons — Shah Cheragh (CC BY-SA) thumb"
+    },
+    {
+      "id": "qavam-house",
+      "nameFa": "خانه قوام (نارنجستان)",
+      "nameEn": "Qavam House",
+      "category": "تاریخ و معماری",
+      "latitude": 29.6068,
+      "longitude": 52.5524,
+      "durationMinutes": 60,
+      "indoor": true,
+      "familyFriendly": true,
+      "sourceUrl": "https://www.visitiran.ir/attraction/qavam-house",
+      "searchAliases": [
+        "نارنجستان قوام",
+        "qavam house",
+        "narenjestan"
+      ],
+      "imageUrl": "assets/images/places/qavam-house.jpg",
+      "imageAttribution": "© Wikimedia Commons — Qavam House (CC BY-SA)"
+    },
+    {
+      "id": "afif-abad",
+      "nameFa": "باغ عفیف‌آباد",
+      "nameEn": "Afif-Abad Garden",
+      "category": "باغ‌های ایرانی",
+      "latitude": 29.6228,
+      "longitude": 52.4974,
+      "durationMinutes": 90,
+      "indoor": false,
+      "familyFriendly": true,
+      "sourceUrl": "https://www.visitiran.ir/attraction/afif-abad-garden",
+      "searchAliases": [
+        "عفیف آباد",
+        "afif abad"
+      ],
+      "imageUrl": "assets/images/places/afif-abad.jpg",
+      "imageAttribution": "تصویر اختصاصی شیراز‌یار — نسخه نمایشی"
+    },
+    {
+      "id": "persepolis",
+      "nameFa": "تخت جمشید",
+      "nameEn": "Persepolis",
+      "category": "سفرهای اطراف شیراز",
+      "latitude": 29.935,
+      "longitude": 52.8914,
+      "durationMinutes": 180,
+      "indoor": false,
+      "familyFriendly": true,
+      "sourceUrl": "https://whc.unesco.org/en/list/114/",
+      "searchAliases": [
+        "پارسه",
+        "takht jamshid",
+        "persepolis"
+      ],
+      "imageUrl": "assets/images/places/persepolis.jpg",
+      "imageAttribution": "تصویر اختصاصی شیراز‌یار — نسخه نمایشی"
+    },
+    {
+      "id": "naqsh-e-rostam",
+      "nameFa": "نقش رستم",
+      "nameEn": "Naqsh-e Rostam",
+      "category": "سفرهای اطراف شیراز",
+      "latitude": 29.9887,
+      "longitude": 52.8746,
+      "durationMinutes": 90,
+      "indoor": false,
+      "familyFriendly": true,
+      "sourceUrl": "https://www.visitiran.ir/attraction/naqsh-e-rostam",
+      "searchAliases": [
+        "نقش رجب",
+        "naqsh rostam"
+      ],
+      "imageUrl": "assets/images/places/naqsh-e-rostam.jpg",
+      "imageAttribution": "© Wikimedia Commons — Naqsh-e Rostam (CC BY-SA) thumb"
+    },
+    {
+      "id": "pasargadae",
+      "nameFa": "پاسارگاد",
+      "nameEn": "Pasargadae",
+      "category": "سفرهای اطراف شیراز",
+      "latitude": 30.2008,
+      "longitude": 53.179,
+      "durationMinutes": 150,
+      "indoor": false,
+      "familyFriendly": true,
+      "sourceUrl": "https://whc.unesco.org/en/list/1106/",
+      "searchAliases": [
+        "آرامگاه کوروش",
+        "pasargad",
+        "pasargadae"
+      ],
+      "imageUrl": "assets/images/places/pasargadae.jpg",
+      "imageAttribution": "© Wikimedia Commons — Pasargadae (CC BY-SA) thumb"
+    },
+    {
+      "id": "delgosha-garden",
+      "nameFa": "باغ دلگشا",
+      "nameEn": "Delgosha Garden",
+      "category": "باغ‌های ایرانی",
+      "latitude": 29.6365,
+      "longitude": 52.5765,
+      "durationMinutes": 75,
+      "indoor": false,
+      "familyFriendly": true,
+      "sourceUrl": "https://www.alibaba.ir/mag/fars/shiraz/shiraz-attractions/",
+      "searchAliases": [
+        "دلگشا",
+        "delgosha"
+      ],
+      "imageUrl": "assets/images/places/delgosha-garden.jpg",
+      "imageAttribution": "© Wikimedia Commons — Delgosha Garden (CC BY-SA) thumb"
+    },
+    {
+      "id": "jahan-nama-garden",
+      "nameFa": "باغ جهان‌نما",
+      "nameEn": "Jahan Nama Garden",
+      "category": "باغ‌های ایرانی",
+      "latitude": 29.628,
+      "longitude": 52.5595,
+      "durationMinutes": 60,
+      "indoor": false,
+      "familyFriendly": true,
+      "sourceUrl": "https://www.alibaba.ir/mag/fars/shiraz/shiraz-attractions/",
+      "searchAliases": [
+        "جهان نما",
+        "jahan nama"
+      ],
+      "imageUrl": "assets/images/places/jahan-nama-garden.jpg",
+      "imageAttribution": "تصویر اختصاصی شیراز‌یار — نسخه نمایشی"
+    },
+    {
+      "id": "parsmuseum",
+      "nameFa": "باغ نظر (موزه پارس)",
+      "nameEn": "Pars Museum",
+      "category": "موزه‌ها",
+      "latitude": 29.6195,
+      "longitude": 52.5435,
+      "durationMinutes": 45,
+      "indoor": true,
+      "familyFriendly": true,
+      "sourceUrl": "https://www.alibaba.ir/mag/fars/shiraz/shiraz-attractions/",
+      "searchAliases": [
+        "موزه پارس",
+        "bagh nazar",
+        "pars museum"
+      ],
+      "imageUrl": "assets/images/places/parsmuseum.jpg",
+      "imageAttribution": "تصویر اختصاصی شیراز‌یار — نسخه نمایشی"
+    },
+    {
+      "id": "khwaju-kermani",
+      "nameFa": "آرامگاه خواجوی کرمانی",
+      "nameEn": "Khwaju Kermani Tomb",
+      "category": "شعر و ادبیات",
+      "latitude": 29.635,
+      "longitude": 52.565,
+      "durationMinutes": 40,
+      "indoor": false,
+      "familyFriendly": true,
+      "sourceUrl": "https://www.karnaval.ir/things-to-do/list-shiraz",
+      "searchAliases": [
+        "خواجوی کرمانی",
+        "khwaju"
+      ],
+      "imageUrl": "assets/images/places/khwaju-kermani.jpg",
+      "imageAttribution": "تصویر اختصاصی شیراز‌یار — نسخه نمایشی"
+    },
+    {
+      "id": "quran-gate",
+      "nameFa": "دروازه قرآن",
+      "nameEn": "Quran Gate",
+      "category": "تاریخ و معماری",
+      "latitude": 29.6353,
+      "longitude": 52.5746,
+      "durationMinutes": 30,
+      "indoor": false,
+      "familyFriendly": true,
+      "sourceUrl": "https://www.alibaba.ir/mag/fars/shiraz/shiraz-attractions/",
+      "searchAliases": [
+        "دروازه قران",
+        "quran gate"
+      ],
+      "imageUrl": "assets/images/places/quran-gate.jpg",
+      "imageAttribution": "تصویر اختصاصی شیراز‌یار — نسخه نمایشی"
+    },
+    {
+      "id": "zeynat-ol-molk",
+      "nameFa": "خانه زینت‌الملک",
+      "nameEn": "Zinat ol-Molk House",
+      "category": "تاریخ و معماری",
+      "latitude": 29.6095,
+      "longitude": 52.551,
+      "durationMinutes": 50,
+      "indoor": true,
+      "familyFriendly": true,
+      "sourceUrl": "https://www.alibaba.ir/mag/fars/shiraz/shiraz-attractions/",
+      "searchAliases": [
+        "زینت الملک",
+        "zeynat"
+      ],
+      "imageUrl": "assets/images/places/zeynat-ol-molk.jpg",
+      "imageAttribution": "تصویر اختصاصی شیراز‌یار — نسخه نمایشی"
+    },
+    {
+      "id": "khan-school",
+      "nameFa": "مدرسه خان",
+      "nameEn": "Khan School",
+      "category": "تاریخ و معماری",
+      "latitude": 29.615,
+      "longitude": 52.548,
+      "durationMinutes": 35,
+      "indoor": true,
+      "familyFriendly": true,
+      "sourceUrl": "https://www.alibaba.ir/mag/fars/shiraz/shiraz-attractions/",
+      "searchAliases": [
+        "مدرسه خان",
+        "khan school"
+      ],
+      "imageUrl": "assets/images/places/khan-school.jpg",
+      "imageAttribution": "تصویر اختصاصی شیراز‌یار — نسخه نمایشی"
+    },
+    {
+      "id": "atigh-mosque",
+      "nameFa": "مسجد عتیق",
+      "nameEn": "Atigh Mosque",
+      "category": "زیارتی و مذهبی",
+      "latitude": 29.606,
+      "longitude": 52.558,
+      "durationMinutes": 40,
+      "indoor": true,
+      "familyFriendly": true,
+      "sourceUrl": "https://www.alibaba.ir/mag/fars/shiraz/shiraz-attractions/",
+      "searchAliases": [
+        "عتیق",
+        "atigh"
+      ],
+      "imageUrl": "assets/images/places/atigh-mosque.jpg",
+      "imageAttribution": "تصویر اختصاصی شیراز‌یار — نسخه نمایشی"
+    },
+    {
+      "id": "shapouri-house",
+      "nameFa": "عمارت شاپوری",
+      "nameEn": "Shapouri House",
+      "category": "تاریخ و معماری",
+      "latitude": 29.612,
+      "longitude": 52.522,
+      "durationMinutes": 50,
+      "indoor": true,
+      "familyFriendly": true,
+      "sourceUrl": "https://www.alibaba.ir/mag/fars/shiraz/shiraz-attractions/",
+      "searchAliases": [
+        "شاپوری",
+        "shapouri"
+      ],
+      "imageUrl": "assets/images/places/shapouri-house.jpg",
+      "imageAttribution": "تصویر اختصاصی شیراز‌یار — نسخه نمایشی"
+    },
+    {
+      "id": "haft-tanan",
+      "nameFa": "موزه هفت‌تنان",
+      "nameEn": "Haft Tanan Museum",
+      "category": "موزه‌ها",
+      "latitude": 29.625,
+      "longitude": 52.581,
+      "durationMinutes": 45,
+      "indoor": false,
+      "familyFriendly": true,
+      "sourceUrl": "https://www.alibaba.ir/mag/fars/shiraz/shiraz-attractions/",
+      "searchAliases": [
+        "هفت تنان",
+        "haft tanan"
+      ],
+      "imageUrl": "assets/images/places/haft-tanan.jpg",
+      "imageAttribution": "تصویر اختصاصی شیراز‌یار — نسخه نمایشی"
+    },
+    {
+      "id": "vakil-water-reservoir",
+      "nameFa": "آب‌انبار وکیل",
+      "nameEn": "Vakil Water Reservoir",
+      "category": "موزه‌ها",
+      "latitude": 29.6149,
+      "longitude": 52.545,
+      "durationMinutes": 30,
+      "indoor": true,
+      "familyFriendly": true,
+      "sourceUrl": "https://www.alibaba.ir/mag/fars/shiraz/shiraz-attractions/",
+      "searchAliases": [
+        "آب انبار وکیل",
+        "ab anbar"
+      ],
+      "imageUrl": "assets/images/places/vakil-water-reservoir.jpg",
+      "imageAttribution": "تصویر اختصاصی شیراز‌یار — نسخه نمایشی"
+    },
+    {
+      "id": "moshir-caravanserai",
+      "nameFa": "سرای مشیر",
+      "nameEn": "Moshir Caravanserai",
+      "category": "خرید و بازار",
+      "latitude": 29.614,
+      "longitude": 52.5445,
+      "durationMinutes": 40,
+      "indoor": true,
+      "familyFriendly": true,
+      "sourceUrl": "https://www.alibaba.ir/mag/fars/shiraz/shiraz-attractions/",
+      "searchAliases": [
+        "مشیر",
+        "moshir"
+      ],
+      "imageUrl": "assets/images/places/moshir-caravanserai.jpg",
+      "imageAttribution": "تصویر اختصاصی شیراز‌یار — نسخه نمایشی"
+    },
+    {
+      "id": "babakoohi",
+      "nameFa": "آرامگاه باباکوهی",
+      "nameEn": "Babakoohi Tomb",
+      "category": "طبیعت و اطراف شیراز",
+      "latitude": 29.64,
+      "longitude": 52.56,
+      "durationMinutes": 60,
+      "indoor": false,
+      "familyFriendly": true,
+      "sourceUrl": "https://www.alibaba.ir/mag/fars/shiraz/shiraz-attractions/",
+      "searchAliases": [
+        "باباکوهی",
+        "babakoohi"
+      ],
+      "imageUrl": "assets/images/places/babakoohi.jpg",
+      "imageAttribution": "تصویر اختصاصی شیراز‌یار — نسخه نمایشی"
+    },
+    {
+      "id": "drak-park",
+      "nameFa": "پارک کوهستانی دراک",
+      "nameEn": "Derak Park",
+      "category": "طبیعت و اطراف شیراز",
+      "latitude": 29.65,
+      "longitude": 52.45,
+      "durationMinutes": 120,
+      "indoor": false,
+      "familyFriendly": true,
+      "sourceUrl": "https://www.alibaba.ir/mag/fars/shiraz/shiraz-attractions/",
+      "searchAliases": [
+        "دراک",
+        "derak",
+        "drak"
+      ],
+      "imageUrl": "assets/images/places/drak-park.jpg",
+      "imageAttribution": "تصویر اختصاصی شیراز‌یار — نسخه نمایشی"
+    },
+    {
+      "id": "music-museum",
+      "nameFa": "موزه موسیقی",
+      "nameEn": "Music Museum",
+      "category": "موزه‌ها",
+      "latitude": 29.608,
+      "longitude": 52.55,
+      "durationMinutes": 45,
+      "indoor": true,
+      "familyFriendly": true,
+      "sourceUrl": "https://www.karnaval.ir/things-to-do/list-shiraz",
+      "searchAliases": [
+        "موسیقی",
+        "music museum"
+      ],
+      "imageUrl": "assets/images/places/music-museum.jpg",
+      "imageAttribution": "تصویر اختصاصی شیراز‌یار — نسخه نمایشی"
+    },
+    {
+      "id": "ilkhani-garden",
+      "nameFa": "باغ ایلخانی",
+      "nameEn": "Ilkhani Garden",
+      "category": "باغ‌های ایرانی",
+      "latitude": 29.615,
+      "longitude": 52.525,
+      "durationMinutes": 60,
+      "indoor": false,
+      "familyFriendly": true,
+      "sourceUrl": "https://www.karnaval.ir/things-to-do/list-shiraz",
+      "searchAliases": [
+        "ایلخانی",
+        "ilkhani"
+      ],
+      "imageUrl": "assets/images/places/ilkhani-garden.jpg",
+      "imageAttribution": "تصویر اختصاصی شیراز‌یار — نسخه نمایشی"
+    },
+    {
+      "id": "jannat-garden",
+      "nameFa": "باغ جنت",
+      "nameEn": "Jannat Garden",
+      "category": "باغ‌های ایرانی",
+      "latitude": 29.605,
+      "longitude": 52.48,
+      "durationMinutes": 60,
+      "indoor": false,
+      "familyFriendly": true,
+      "sourceUrl": "https://www.karnaval.ir/things-to-do/list-shiraz",
+      "searchAliases": [
+        "جنت",
+        "jannat"
+      ],
+      "imageUrl": "assets/images/places/jannat-garden.jpg",
+      "imageAttribution": "تصویر اختصاصی شیراز‌یار — نسخه نمایشی"
+    },
+    {
+      "id": "qalat-village",
+      "nameFa": "روستای قلات",
+      "nameEn": "Qalat Village",
+      "category": "سفرهای اطراف شیراز",
+      "latitude": 29.82,
+      "longitude": 52.32,
+      "durationMinutes": 180,
+      "indoor": false,
+      "familyFriendly": true,
+      "sourceUrl": "https://www.karnaval.ir/things-to-do/list-shiraz",
+      "searchAliases": [
+        "قلات",
+        "qalat"
+      ],
+      "imageUrl": "assets/images/places/qalat-village.jpg",
+      "imageAttribution": "تصویر اختصاصی شیراز‌یار — نسخه نمایشی"
+    },
+    {
+      "id": "maharloo-lake",
+      "nameFa": "دریاچه مهارلو",
+      "nameEn": "Maharloo Lake",
+      "category": "طبیعت و اطراف شیراز",
+      "latitude": 29.45,
+      "longitude": 52.8,
+      "durationMinutes": 120,
+      "indoor": false,
+      "familyFriendly": true,
+      "sourceUrl": "https://www.karnaval.ir/things-to-do/list-shiraz",
+      "searchAliases": [
+        "مهارلو",
+        "maharloo"
+      ],
+      "imageUrl": "assets/images/places/maharloo-lake.jpg",
+      "imageAttribution": "© Wikimedia Commons — Maharloo Lake (CC BY-SA)"
+    },
+    {
+      "id": "narenjestan-ghavam",
+      "nameFa": "باغ نارنجستان",
+      "nameEn": "Narenjestan Garden",
+      "category": "باغ‌های ایرانی",
+      "latitude": 29.607,
+      "longitude": 52.553,
+      "durationMinutes": 60,
+      "indoor": false,
+      "familyFriendly": true,
+      "sourceUrl": "https://www.alibaba.ir/mag/fars/shiraz/shiraz-attractions/",
+      "searchAliases": [
+        "نارنجستان",
+        "narenjestan"
+      ],
+      "imageUrl": "assets/images/places/narenjestan-ghavam.jpg",
+      "imageAttribution": "© Wikimedia Commons — Qavam House (CC BY-SA) thumb"
+    }
+  ]
+}

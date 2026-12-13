@@ -1,0 +1,1 @@
+"""ShirazYar backend service."""

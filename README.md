@@ -72,3 +72,14 @@ Vazirmatn is bundled under the SIL Open Font License in `app/assets/fonts/OFL.tx
 - **Built with:** Flutter 3.44.8 (Drift/SQLite), Python FastAPI + SQLAlchemy + Alembic, Docker. Read `IMPLEMENTATION_STATUS.md` + `docs/release-and-integrations.md` before any Myket upload.
 - **Run (app):** `cd app && flutter pub get && dart run build_runner build && flutter run`. **Run (backend):** see `backend/` (FastAPI + docker-compose).
 - **Change:** `app/lib` (UI/logic), `backend/shirazyar` (API). **Do NOT touch / never commit:** store credentials, signing keys, Myket verification secrets; `.dart_tool/`, `build/`.
+
+---
+
+### Built by Nima Zare
+
+**Nima Zare** — Full-Stack Developer & Product Builder · Shiraz, Iran · remote worldwide
+
+- Portfolio: [nimabuild.podu.dev](https://nimabuild.podu.dev/)
+- GitHub: [@nimabuild](https://github.com/nimabuild)
+- LinkedIn: [nima-zare-dev](https://www.linkedin.com/in/nima-zare-dev/)
+- Email: nima1991zare@gmail.com

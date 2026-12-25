@@ -7,7 +7,7 @@ authors:
     given-names: Nima
     email: nima1991zare@gmail.com
     website: "https://nimabuild.podu.dev/"
-repository-code: "https://github.com/nimabuild/shirazyar"
+repository-code: "https://github.com/nima1991zare/shirazyar"
 url: "https://nimabuild.podu.dev/"
 abstract: "Persian-first offline Shiraz itinerary app: Flutter client, FastAPI backend, deterministic planner - by Nima Zare"
 keywords:
